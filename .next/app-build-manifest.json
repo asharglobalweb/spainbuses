@@ -1,0 +1,99 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-4e3f0051c8a6847d.js",
+      "static/chunks/4bd1b696-a4b9de495e836315.js",
+      "static/chunks/684-be98d739a388e3f9.js",
+      "static/chunks/main-app-f3a1108899240651.js",
+      "static/chunks/app/_not-found/page-7b137d85f9de4771.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-4e3f0051c8a6847d.js",
+      "static/chunks/4bd1b696-a4b9de495e836315.js",
+      "static/chunks/684-be98d739a388e3f9.js",
+      "static/chunks/main-app-f3a1108899240651.js",
+      "static/css/a9aaab3fedfda138.css",
+      "static/chunks/8e1d74a4-5a9aa57ccb672484.js",
+      "static/chunks/150-c7b991679696a3a2.js",
+      "static/chunks/874-902a6c929139bcb5.js",
+      "static/chunks/281-8e50fd792de851a1.js",
+      "static/chunks/app/layout-e594ec0e698f686c.js"
+    ],
+    "/about-us/page": [
+      "static/chunks/webpack-4e3f0051c8a6847d.js",
+      "static/chunks/4bd1b696-a4b9de495e836315.js",
+      "static/chunks/684-be98d739a388e3f9.js",
+      "static/chunks/main-app-f3a1108899240651.js",
+      "static/chunks/150-c7b991679696a3a2.js",
+      "static/chunks/281-8e50fd792de851a1.js",
+      "static/chunks/app/about-us/page-01ab895dce9a8463.js"
+    ],
+    "/corporate-events/page": [
+      "static/chunks/webpack-4e3f0051c8a6847d.js",
+      "static/chunks/4bd1b696-a4b9de495e836315.js",
+      "static/chunks/684-be98d739a388e3f9.js",
+      "static/chunks/main-app-f3a1108899240651.js",
+      "static/css/3cd83cfe34ca397f.css",
+      "static/css/a7f3a3cc6fce97cb.css",
+      "static/chunks/150-c7b991679696a3a2.js",
+      "static/chunks/274-ed4966261baf9509.js",
+      "static/chunks/874-902a6c929139bcb5.js",
+      "static/chunks/281-8e50fd792de851a1.js",
+      "static/chunks/187-35bc9781c700a971.js",
+      "static/chunks/app/corporate-events/page-fa3fa7c67bbec128.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-4e3f0051c8a6847d.js",
+      "static/chunks/4bd1b696-a4b9de495e836315.js",
+      "static/chunks/684-be98d739a388e3f9.js",
+      "static/chunks/main-app-f3a1108899240651.js",
+      "static/css/3cd83cfe34ca397f.css",
+      "static/chunks/150-c7b991679696a3a2.js",
+      "static/chunks/274-ed4966261baf9509.js",
+      "static/chunks/281-8e50fd792de851a1.js",
+      "static/chunks/app/page-c204c5c3a7e83868.js"
+    ],
+    "/shuttles/page": [
+      "static/chunks/webpack-4e3f0051c8a6847d.js",
+      "static/chunks/4bd1b696-a4b9de495e836315.js",
+      "static/chunks/684-be98d739a388e3f9.js",
+      "static/chunks/main-app-f3a1108899240651.js",
+      "static/css/3cd83cfe34ca397f.css",
+      "static/css/a7f3a3cc6fce97cb.css",
+      "static/chunks/150-c7b991679696a3a2.js",
+      "static/chunks/274-ed4966261baf9509.js",
+      "static/chunks/874-902a6c929139bcb5.js",
+      "static/chunks/281-8e50fd792de851a1.js",
+      "static/chunks/187-35bc9781c700a971.js",
+      "static/chunks/app/shuttles/page-e493c10a163839c7.js"
+    ],
+    "/transfers/page": [
+      "static/chunks/webpack-4e3f0051c8a6847d.js",
+      "static/chunks/4bd1b696-a4b9de495e836315.js",
+      "static/chunks/684-be98d739a388e3f9.js",
+      "static/chunks/main-app-f3a1108899240651.js",
+      "static/css/3cd83cfe34ca397f.css",
+      "static/css/a7f3a3cc6fce97cb.css",
+      "static/chunks/150-c7b991679696a3a2.js",
+      "static/chunks/274-ed4966261baf9509.js",
+      "static/chunks/874-902a6c929139bcb5.js",
+      "static/chunks/281-8e50fd792de851a1.js",
+      "static/chunks/187-35bc9781c700a971.js",
+      "static/chunks/app/transfers/page-d4d7bba48972144b.js"
+    ],
+    "/school-trips/page": [
+      "static/chunks/webpack-4e3f0051c8a6847d.js",
+      "static/chunks/4bd1b696-a4b9de495e836315.js",
+      "static/chunks/684-be98d739a388e3f9.js",
+      "static/chunks/main-app-f3a1108899240651.js",
+      "static/css/3cd83cfe34ca397f.css",
+      "static/css/a7f3a3cc6fce97cb.css",
+      "static/chunks/150-c7b991679696a3a2.js",
+      "static/chunks/274-ed4966261baf9509.js",
+      "static/chunks/874-902a6c929139bcb5.js",
+      "static/chunks/281-8e50fd792de851a1.js",
+      "static/chunks/187-35bc9781c700a971.js",
+      "static/chunks/app/school-trips/page-b534dec08901ea8e.js"
+    ]
+  }
+}
